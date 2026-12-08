@@ -378,7 +378,7 @@
   padding: 15px 26px;
   border: 0;
   border-radius: 0;
-  background-color: #1f5b46;
+  background-color: var(--color-whatsapp);
   color: #ffffff;
   font-size: 12px;
   letter-spacing: 0.09em;
@@ -387,7 +387,7 @@
 }
 
 .hero-actions .btn-outline:hover {
-  background-color: #174735;
+  background-color: var(--color-whatsapp-hover);
   color: #ffffff;
   transform: translateY(-2px);
 }
