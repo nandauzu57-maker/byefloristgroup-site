@@ -1,0 +1,34 @@
+/**
+ * ============================================================================
+ * DATA KATEGORI KARANGAN BUNGA PAPAN
+ * ============================================================================
+ */
+window.FLORIST_CATEGORIES = [
+  {
+    id: "duka-cita",
+    name: "Bunga Papan Duka Cita",
+    shortLabel: "Duka Cita",
+    description:
+      "Rangkaian bunga papan untuk menyampaikan belasungkawa dan penghormatan.",
+    image: "../assets/images/papan-duka-hitam-putih.jpeg",
+    alt: "Bunga papan duka cita hitam putih dengan rangkaian bunga krisan putih"
+  },
+  {
+    id: "grand-opening",
+    name: "Bunga Papan Grand Opening",
+    shortLabel: "Grand Opening",
+    description:
+      "Rangkaian ucapan selamat untuk pembukaan usaha dan acara spesial.",
+    image: "../assets/images/papan-grand-opening.jpeg",
+    alt: "Bunga papan ucapan selamat untuk pembukaan usaha"
+  },
+  {
+    id: "ucapan-selamat",
+    name: "Bunga Papan Ucapan Selamat",
+    shortLabel: "Ucapan Selamat",
+    description:
+      "Pilihan rangkaian untuk anniversary, promosi, dan pencapaian baru.",
+    image: "../assets/images/papan-ucapan-promosi.jpeg",
+    alt: "Bunga papan ucapan selamat atas promosi"
+  }
+];

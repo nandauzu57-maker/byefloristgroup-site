@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Dasar — Silakan sesuaikan judul dan deskripsi dengan nama brand & kota Anda -->
+  <title>Karangan Bunga &amp; Rangkaian Spesial — byefloristgroup</title>
+  <meta name="description" content="byefloristgroup berbasis di Depok, melayani pesanan karangan papan bunga dan rangkaian spesial. Konsultasikan desain serta pengiriman untuk acara Anda.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph untuk pratinjau saat dibagikan di WhatsApp / Media Sosial -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Karangan Bunga &amp; Rangkaian Spesial — byefloristgroup">
+  <meta property="og:description" content="Dari ucapan selamat hingga ungkapan duka cita, kami menyiapkan karangan papan bunga dengan sentuhan personal untuk berbagai acara di Kota Depok dan sekitarnya.">
+  <meta property="og:image" content="../assets/images/papan-ucapan-anniversary.jpeg">
+
+  <!-- Google Fonts: Cormorant Garamond (Serif Elegan) & Plus Jakarta Sans (Sans-Serif Modern) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets Modular -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/sections.css">
+
+  <!-- Schema.org LocalBusiness / Florist (Akan diperbarui otomatis dari config/siteConfig.js) -->
+  <script type="application/ld+json" id="florist-schema">
+    {
+      "@context": "https://schema.org",
+      "@type": "Florist",
+      "name": "byefloristgroup",
+      "description": "byefloristgroup berbasis di Depok, melayani pesanan karangan papan bunga dan rangkaian spesial untuk pernikahan, grand opening, ucapan selamat, wisuda, dan duka cita.",
+      "telephone": "0819-2723-0301",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Byeflorist Depok & Sekitarnya"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "Rp - Rp"
+    }
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       A. NAVBAR STICKY
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="brand-logo" href="#beranda" aria-label="Beranda ByeFlorist">
+        <img
+          class="brand-mark-image"
+          src="../assets/images/logo-byefloristgroup-round.jpeg"
+          alt=""
+          width="768"
+          height="768"
+        >
+        <span class="brand-text">
+          <span class="brand-name">ByeFlorist</span>
+          <span class="brand-sub">Flower Shop · Bunga Papan</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#kategori">Pilihan Bunga</a>
+        <a href="#katalog">Katalog</a>
+        <a href="#tentang-kami">Mengapa ByeFlorist</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm btn-nav-cta" data-wa-link href="#" target="_blank" rel="noopener noreferrer">
+          Pesan Sekarang
+        </a>
+        <button class="hamburger-btn" id="hamburger-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Navigasi mobile">
+        <a href="#beranda">Beranda</a>
+        <a href="#kategori">Pilihan Bunga</a>
+        <a href="#katalog">Katalog</a>
+        <a href="#tentang-kami">Mengapa ByeFlorist</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="btn btn-primary" data-wa-link href="#" target="_blank" rel="noopener noreferrer">
+        Pesan Sekarang via WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         B. HERO SECTION
+         ==================================================================== -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal is-visible">
+          <span class="eyebrow">UNTUK MOMEN BERARTI · DEPOK DAN SEKITARNYA</span>
+          <h1>Hadirkan kesan indah di setiap momen.</h1>
+          <p class="hero-subheadline">
+            Dari ucapan selamat hingga ungkapan duka cita, kami menyiapkan karangan papan bunga dengan sentuhan personal untuk berbagai acara di Kota Depok dan sekitarnya. Hubungi kami untuk memastikan jadwal pengerjaan serta pengiriman express 2 jam tersedia bagi alamat Anda.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#katalog">
+              Temukan Rangkaian
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn-outline" data-wa-link href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+              </svg>
+              Pesan via WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </span>
+              <span>Layanan Express: Proses kilat hanya 2 jam</span>
+            </div>
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </span>
+              <span>Layanan Depok dan sekitarnya</span>
+            </div>
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </span>
+              <span>Harga jelas di awal &amp; dikonfirmasi dahulu</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1 is-visible">
+          <div class="hero-frame">
+            <img
+              src="../assets/images/papan-ucapan-anniversary.jpeg"
+              alt="Karangan papan bunga byefloristgroup untuk momen berarti di Depok dan sekitarnya"
+              width="768"
+              height="1024"
+              loading="eager"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="hero-floating-badge">
+            <strong>Karangan Papan Bunga</strong>
+            <small>Dirangkai sesuai pesan, cerita, dan momen Anda.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         C. KATEGORI PRODUK
+         ==================================================================== -->
+    <section class="section section-white" id="kategori">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Dirangkai untuk Cerita Anda</span>
+          <h2>Pilih momen, kami bantu bungakan.</h2>
+          <p class="section-subtitle">
+            Satu pesan personal membuat rangkaian terasa lebih dekat. Pilih jenis acara, lalu bicarakan desain dan detailnya bersama kami.
+          </p>
+        </div>
+
+        <div class="category-grid" id="category-grid">
+          <!-- Dirender otomatis dari data/categories.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         D. KATALOG PRODUK
+         ==================================================================== -->
+    <section class="section section-ivory" id="katalog">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Untuk Hari yang Tak Bisa Diulang</span>
+          <h2>Ada banyak cara untuk hadir.</h2>
+          <p class="section-subtitle">
+            Turut berbahagia, menyampaikan belasungkawa, atau merayakan pencapaian baru—bunga bisa mewakili perhatian Anda dengan cara yang istimewa. Desain, ukuran, dan pilihan dapat disesuaikan dengan kebutuhan acara.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="filter-pills" id="category-filters" role="tablist" aria-label="Filter kategori produk">
+            <!-- Tombol filter dirender oleh js/renderers.js -->
+          </div>
+          <div class="search-box">
+            <label class="sr-only" for="product-search">Cari produk bunga papan</label>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="product-search"
+              placeholder="Cari nama desain atau momen..."
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Kartu produk dirender otomatis dari data/products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         E. KEUNGGULAN LAYANAN & TENTANG KAMI
+         ==================================================================== -->
+    <section class="section section-white" id="layanan">
+      <div class="container">
+        <div class="about-banner reveal" id="tentang-kami">
+          <div class="about-banner-text">
+            <span class="eyebrow">Bunga untuk Momen Anda · Depok dan Sekitarnya</span>
+            <h3>Tenang, urusan bunga kami bantu.</h3>
+            <p>
+              Karangan bunga bukan sekadar hiasan—ia menyampaikan doa, rasa bangga, dan kepedulian Anda. <strong data-brand-name>byefloristgroup</strong> membantu menyiapkan pilihan karangan papan bunga untuk berbagai acara di Depok dan sekitarnya dengan detail yang dibicarakan bersama.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <strong>Detail</strong>
+              <span>Ucapan &amp; desain dikonfirmasi</span>
+            </div>
+            <div class="stat-card">
+              <strong>Express 2 Jam</strong>
+              <span>Jadwal pengerjaan dikoordinasikan</span>
+            </div>
+            <div class="stat-card">
+              <strong>Jelas</strong>
+              <span>Biaya &amp; ongkir diinformasikan di awal</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Komitmen Layanan ByeFlorist</span>
+          <h2>Pesanan jelas, hati lebih tenang.</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <h3>Jadwal Pengerjaan Dikoordinasikan</h3>
+            <p>Waktu penyelesaian dan layanan express 2 jam dikonfirmasi berdasarkan pesanan Anda.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8L12 3z" />
+              </svg>
+            </div>
+            <h3>Desain Mengikuti Cerita Anda</h3>
+            <p>Pilih jenis rangkaian, tema warna, serta ucapan personal yang ingin disampaikan.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+              </svg>
+            </div>
+            <h3>Konsultasi Mudah via WhatsApp</h3>
+            <p>Bicarakan jenis bunga, detail tulisan, dan kisaran anggaran secara langsung dengan admin.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9-9 4.03-9 9 4.03 9 9 9Z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Detail &amp; Biaya Dikonfirmasi</h3>
+            <p>Harga rangkaian dan ongkos kirim dikonfirmasi terlebih dahulu sebelum Anda menyetujui pesanan.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+            </div>
+            <h3>Pengiriman Depok &amp; Sekitarnya</h3>
+            <p>Jangkauan, waktu antar, dan ongkos kirim dicek sesuai alamat tujuan acara.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         F. CARA PEMESANAN
+         ==================================================================== -->
+    <section class="section section-ivory" id="cara-pesan">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Praktis dan Personal</span>
+          <h2>Cara mudah pesan karangan bunga.</h2>
+          <p class="section-subtitle">
+            Ikuti langkah sederhana berikut untuk memesan karangan bunga papan. Detail harga, pembayaran, dan pengiriman akan dikonfirmasi sebelum pesanan diproses.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <h3>Pilih Desain Bunga Papan</h3>
+            <p>Tentukan jenis karangan papan bunga dan tema desain sesuai kebutuhan acara Anda.</p>
+          </article>
+          <article class="step-card reveal reveal-delay-1">
+            <span class="step-number">02</span>
+            <h3>Konsultasi via WhatsApp</h3>
+            <p>Hubungi kami dan sampaikan jenis bunga, ucapan, alamat acara, serta waktu pengiriman yang diinginkan.</p>
+          </article>
+          <article class="step-card reveal reveal-delay-2">
+            <span class="step-number">03</span>
+            <h3>Pilih Desain &amp; Konfirmasi Biaya</h3>
+            <p>Tentukan tulisan papan dan nama pengirim. Harga rangkaian, ongkir, serta ketentuan pembayaran dikonfirmasi terlebih dahulu.</p>
+          </article>
+          <article class="step-card reveal reveal-delay-1">
+            <span class="step-number">04</span>
+            <h3>Proses Perangkaian</h3>
+            <p>Setelah detail pesanan dan ketentuan disepakati, rangkaian disiapkan sesuai pilihan yang telah dikonfirmasi.</p>
+          </article>
+          <article class="step-card reveal reveal-delay-2">
+            <span class="step-number">05</span>
+            <h3>Koordinasi Pengiriman</h3>
+            <p>Pastikan alamat dan waktu acara sudah benar. Jadwal pengantaran di Depok dan sekitarnya dikoordinasikan bersama tim kami.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         G. FAQ ACCORDION
+         ==================================================================== -->
+    <section class="section section-ivory" id="faq">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Jawaban Sebelum Memesan</span>
+          <h2>Ada yang ingin ditanyakan?</h2>
+          <p class="section-subtitle">
+            Belum menemukan jawabannya? Kirim pesan melalui WhatsApp, kami siap membantu membicarakan kebutuhan Anda.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <!-- Item FAQ dirender otomatis dari data/faqs.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         H. CTA PENUTUP
+         ==================================================================== -->
+    <section class="cta-section">
+      <div class="container cta-box reveal">
+        <div class="cta-copy">
+          <span class="eyebrow">Layanan Express · Kota Depok dan Sekitarnya</span>
+          <h2>Pesan Karangan Bunga di ByeFlorist Hari Ini</h2>
+          <p>Hubungi tim kami untuk konsultasi rangkaian dan menanyakan ketersediaan proses express 2 jam sesuai pesanan serta alamat tujuan.</p>
+        </div>
+        <a class="btn btn-light" data-wa-link href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+          </svg>
+          Chat WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         I. KONTAK & GOOGLE MAPS
+         ==================================================================== -->
+    <section class="section section-ivory" id="kontak">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Area Layanan · Depok dan Sekitarnya</span>
+          <h2>Pengiriman ke seluruh Kota Depok dan Sekitarnya</h2>
+          <p class="section-subtitle">
+            Kami menerima pesanan karangan papan bunga untuk seluruh wilayah Kota Depok dan sekitarnya. Ketersediaan jadwal serta ongkos kirim akan dikonfirmasi berdasarkan alamat tujuan dan waktu acara.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Informasi Kontak & Google Maps -->
+          <div class="contact-info-card reveal reveal-delay-1">
+            <h3>Informasi Toko</h3>
+            <p>Hubungi admin byefloristgroup untuk pemesanan area Depok &amp; sekitarnya, atau kunjungi lokasi toko kami.</p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>WhatsApp Admin</strong>
+                  <a data-wa-link data-wa-display href="https://wa.me/6281927230301" target="_blank" rel="noopener noreferrer">0819-2723-0301</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z" />
+                    <circle cx="12" cy="11" r="2.2" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Lokasi &amp; Area Layanan</strong>
+                  <span data-address>Byeflorist Depok &amp; Sekitarnya</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Jam Operasional</strong>
+                  <span data-hours>Senin – Minggu, 24 Jam</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Instagram</strong>
+                  <a data-instagram-link href="#" target="_blank" rel="noopener noreferrer">@byefloristgroup</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="map-embed">
+              <iframe
+                id="google-map-iframe"
+                title="Peta lokasi Byeflorist Depok"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <a
+              class="btn btn-outline btn-sm map-link-btn"
+              data-maps-link
+              href="https://maps.app.goo.gl/bpyzsEDJxLjZ1c7w6?g_st=ic"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buka Lokasi di Google Maps →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo footer-brand" href="#beranda">
+            <img
+              class="brand-logo-image"
+              src="../assets/images/logo-byefloristgroup.jpg"
+              alt="Logo byefloristgroup"
+              width="485"
+              height="330"
+            >
+            <span class="brand-emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21V9" />
+                <path d="M12 13c-3.5 0-6-2.5-6-6 3.5 0 6 2.5 6 6Z" />
+                <path d="M12 11c3.5 0 6-2.5 6-6-3.5 0-6 2.5-6 6Z" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-brand-name>byefloristgroup</span>
+              <span class="brand-sub" data-brand-tagline>Atelier Bunga Papan</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-brand-description>
+            Menghadirkan karangan bunga papan berdesain eksklusif dengan rangkaian bunga segar pilihan untuk setiap momen penuh makna.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#kategori">Kategori Bunga</a></li>
+            <li><a href="#katalog">Katalog Bunga</a></li>
+            <li><a href="#layanan">Layanan &amp; Tentang Kami</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak &amp; Lokasi</h4>
+          <ul class="footer-links">
+            <li>WhatsApp: <a data-wa-link data-wa-display href="https://wa.me/6281927230301" target="_blank" rel="noopener noreferrer">0819-2723-0301</a></li>
+            <li>Lokasi: <span data-address>Byeflorist Depok &amp; Sekitarnya</span></li>
+            <li>Jam Buka: <span data-hours>Senin – Minggu, 24 Jam</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Media &amp; Peta</h4>
+          <ul class="footer-links">
+            <li>Instagram: <a data-instagram-link href="#" target="_blank" rel="noopener noreferrer">@byefloristgroup</a></li>
+            <li><a data-maps-link href="https://maps.app.goo.gl/bpyzsEDJxLjZ1c7w6?g_st=ic" target="_blank" rel="noopener noreferrer">Buka Lokasi di Google Maps →</a></li>
+            <li><a data-wa-link href="https://wa.me/6281927230301" target="_blank" rel="noopener noreferrer">Chat Admin via WhatsApp →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-copyright-year>2026</span> <span data-brand-name>byefloristgroup</span>. Seluruh hak cipta dilindungi.</span>
+        <span>Luxury Floral Boutique Landing Page</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tombol Floating WhatsApp -->
+  <a class="floating-wa" data-wa-link href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+    </svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <!-- Konfigurasi, Data, dan Logika Aplikasi (Urutan script penting!) -->
+  <script defer src="config/siteConfig.js"></script>
+  <script defer src="data/categories.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/faqs.js"></script>
+  <script defer src="../js/whatsapp.js"></script>
+  <script defer src="../js/renderers.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/main.js"></script>
+</body>
+</html>
