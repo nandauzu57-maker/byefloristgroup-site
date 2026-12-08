@@ -259,7 +259,7 @@
   height: calc(100% + 16px);
   object-fit: cover;
   object-position: center 45%;
-  filter: blur(3px);
+  filter: blur(1.5px);
   transform: scale(1.02);
 }
 
@@ -338,8 +338,9 @@
 .hero-subheadline {
   max-width: 780px;
   margin: 0 auto;
-  color: rgba(255, 255, 255, 0.91);
+  color: #b8e4c7;
   font-size: 15px;
+  font-weight: 700;
   line-height: 1.7;
 }
 
