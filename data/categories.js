@@ -29,7 +29,25 @@ window.FLORIST_CATEGORIES = [
     description:
       "Rangkaian bunga papan untuk menyampaikan ucapan selamat pernikahan.",
     image: "assets/images/bunga-depok-11.jpeg",
-    alt: "Bunga papan ucapan happy wedding dari koleksi Depok"
+    alt: "Bunga papan ucapan happy wedding dari koleksi Depok",
+    images: [
+      {
+        image: "assets/images/bunga-depok-09.jpeg",
+        alt: "Bunga papan ucapan pernikahan dengan rangkaian biru dan kuning"
+      },
+      {
+        image: "assets/images/bunga-depok-11.jpeg",
+        alt: "Bunga papan happy wedding dengan rangkaian merah dan biru"
+      },
+      {
+        image: "assets/images/bunga-depok-12.jpeg",
+        alt: "Bunga papan happy wedding dengan bunga merah, kuning, dan putih"
+      },
+      {
+        image: "assets/images/bunga-depok-17.jpeg",
+        alt: "Bunga papan happy wedding dengan latar hijau dan merah"
+      }
+    ]
   },
   {
     id: "ucapan-selamat",

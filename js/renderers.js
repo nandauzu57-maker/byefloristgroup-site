@@ -14,6 +14,43 @@ window.FloristRenderers = {
       .replace(/'/g, "&#39;");
   },
 
+  renderCategoryMedia(category) {
+    const images =
+      Array.isArray(category.images) && category.images.length
+        ? category.images
+        : [{ image: category.image, alt: category.alt }];
+
+    return `
+      <div class="category-media${images.length > 1 ? " category-media-gallery" : ""}">
+        ${
+          images.length > 1
+            ? `<div class="category-image-grid">${images
+                .map(
+                  (image) => `
+                    <img
+                      src="${this.escapeHtml(image.image)}"
+                      alt="${this.escapeHtml(image.alt || category.name)}"
+                      width="800"
+                      height="600"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                  `
+                )
+                .join("")}</div>`
+            : `<img
+                src="${this.escapeHtml(images[0].image)}"
+                alt="${this.escapeHtml(images[0].alt || category.name)}"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >`
+        }
+      </div>
+    `;
+  },
+
   /**
    * Render Section Kategori Produk + event tombol "Lihat Produk".
    */
@@ -26,16 +63,7 @@ window.FloristRenderers = {
       .map(
         (cat, idx) => `
       <article class="category-card reveal reveal-delay-${idx % 3}">
-        <div class="category-media">
-          <img
-            src="${this.escapeHtml(cat.image)}"
-            alt="${this.escapeHtml(cat.alt)}"
-            width="800"
-            height="600"
-            loading="lazy"
-            decoding="async"
-          >
-        </div>
+        ${this.renderCategoryMedia(cat)}
         <div class="category-body">
           <h3>${this.escapeHtml(cat.name)}</h3>
           <p>${this.escapeHtml(cat.description)}</p>
