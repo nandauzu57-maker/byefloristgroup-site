@@ -90,11 +90,11 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-08",
     name: "Selamat Berbahagia - Depok 09",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
-    description: "Contoh bunga papan ucapan selamat berbahagia dari koleksi Depok.",
+    badge: "Wedding",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-09.jpeg",
     alt: "Bunga papan ucapan selamat berbahagia koleksi Depok nomor 9"
   },
@@ -112,10 +112,10 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-10",
     name: "Happy Wedding - Depok 11",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
+    badge: "Wedding",
     description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-11.jpeg",
     alt: "Bunga papan happy wedding koleksi Depok nomor 11"
@@ -123,10 +123,10 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-11",
     name: "Happy Wedding - Depok 12",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
+    badge: "Wedding",
     description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-12.jpeg",
     alt: "Bunga papan happy wedding koleksi Depok nomor 12"
@@ -156,10 +156,10 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-14",
     name: "Happy Wedding - Depok 15",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
+    badge: "Wedding",
     description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-15.jpeg",
     alt: "Bunga papan happy wedding koleksi Depok nomor 15"
@@ -178,10 +178,10 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-16",
     name: "Happy Wedding - Depok 17",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
+    badge: "Wedding",
     description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-17.jpeg",
     alt: "Bunga papan happy wedding koleksi Depok nomor 17"
@@ -189,10 +189,10 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-17",
     name: "Happy Wedding - Depok 18",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
+    badge: "Wedding",
     description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-18.jpeg",
     alt: "Bunga papan happy wedding koleksi Depok nomor 18"
@@ -200,10 +200,10 @@ window.FLORIST_PRODUCTS = [
   {
     id: "prod-18",
     name: "Happy Wedding - Depok 19",
-    categoryId: "ucapan-selamat",
-    categoryName: "Bunga Papan Ucapan Selamat",
+    categoryId: "wedding",
+    categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
-    badge: "Ucapan Selamat",
+    badge: "Wedding",
     description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
     image: "assets/images/bunga-depok-19.jpeg",
     alt: "Bunga papan happy wedding koleksi Depok nomor 19"

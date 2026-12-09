@@ -23,6 +23,15 @@ window.FLORIST_CATEGORIES = [
     alt: "Bunga papan ucapan selamat untuk pembukaan usaha"
   },
   {
+    id: "wedding",
+    name: "Bunga Papan Wedding",
+    shortLabel: "Wedding",
+    description:
+      "Rangkaian bunga papan untuk menyampaikan ucapan selamat pernikahan.",
+    image: "assets/images/bunga-depok-11.jpeg",
+    alt: "Bunga papan ucapan happy wedding dari koleksi Depok"
+  },
+  {
     id: "ucapan-selamat",
     name: "Bunga Papan Ucapan Selamat",
     shortLabel: "Ucapan Selamat",

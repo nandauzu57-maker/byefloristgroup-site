@@ -399,7 +399,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
-  max-width: 1080px;
+  max-width: 1160px;
   margin-inline: auto;
 }
 
@@ -1277,6 +1277,12 @@
     grid-column: 1 / -1;
     width: calc(50% - 10px);
     justify-self: center;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1120px) {
+  .category-grid > .category-card:nth-child(4):last-child {
+    grid-column: 2;
   }
 }
 
