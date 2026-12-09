@@ -78,7 +78,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-07",
-    name: "Turut Berduka Cita - Depok 08",
+    name: "Turut Berduka Cita",
     categoryId: "duka-cita",
     categoryName: "Bunga Papan Duka Cita",
     size: "Foto rangkaian",
@@ -89,7 +89,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-08",
-    name: "Selamat Berbahagia - Depok 09",
+    name: "Selamat Berbahagia",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -100,7 +100,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-09",
-    name: "Grand Opening - Depok 10",
+    name: "Grand Opening",
     categoryId: "grand-opening",
     categoryName: "Bunga Papan Grand Opening",
     size: "Foto rangkaian",
@@ -111,7 +111,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-10",
-    name: "Happy Wedding - Depok 11",
+    name: "Happy Wedding",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -122,7 +122,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-11",
-    name: "Happy Wedding - Depok 12",
+    name: "Happy Wedding",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -133,7 +133,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-12",
-    name: "Grand Opening - Depok 13",
+    name: "Grand Opening",
     categoryId: "grand-opening",
     categoryName: "Bunga Papan Grand Opening",
     size: "Foto rangkaian",
@@ -144,7 +144,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-13",
-    name: "Grand Opening - Depok 14",
+    name: "Grand Opening",
     categoryId: "grand-opening",
     categoryName: "Bunga Papan Grand Opening",
     size: "Foto rangkaian",
@@ -155,7 +155,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-14",
-    name: "Happy Wedding - Depok 15",
+    name: "Happy Wedding",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -166,7 +166,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-15",
-    name: "Ucapan Dirgahayu - Depok 16",
+    name: "Ucapan Dirgahayu",
     categoryId: "ucapan-selamat",
     categoryName: "Bunga Papan Ucapan Selamat",
     size: "Foto rangkaian",
@@ -177,7 +177,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-16",
-    name: "Happy Wedding - Depok 17",
+    name: "Happy Wedding",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -188,7 +188,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-17",
-    name: "Happy Wedding - Depok 18",
+    name: "Happy Wedding",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -199,7 +199,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-18",
-    name: "Happy Wedding - Depok 19",
+    name: "Happy Wedding",
     categoryId: "wedding",
     categoryName: "Bunga Papan Wedding",
     size: "Foto rangkaian",
@@ -210,7 +210,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-19",
-    name: "Serah Terima Jabatan - Depok 20",
+    name: "Serah Terima Jabatan",
     categoryId: "ucapan-selamat",
     categoryName: "Bunga Papan Ucapan Selamat",
     size: "Foto rangkaian",
@@ -221,7 +221,7 @@ window.FLORIST_PRODUCTS = [
   },
   {
     id: "prod-20",
-    name: "Turut Berduka Cita - Depok 21",
+    name: "Turut Berduka Cita",
     categoryId: "duka-cita",
     categoryName: "Bunga Papan Duka Cita",
     size: "Foto rangkaian",
