@@ -29,7 +29,7 @@ window.FLORIST_FAQS = [
     id: "faq-4",
     question: "Apakah melayani pengiriman di Jogja dan sekitarnya?",
     answer:
-      "byefloristgroup melayani pengiriman di Jogja dan sekitarnya. Kirim alamat lengkap dan tanggal acara melalui WhatsApp agar tim kami dapat mengonfirmasi jangkauan, biaya, serta perkiraan waktu pengantaran."
+      "byefloristgroup berbasis di Jogja. Kirim alamat lengkap dan tanggal acara melalui WhatsApp agar tim kami dapat mengonfirmasi jangkauan, biaya, serta perkiraan waktu pengantaran."
   },
   {
     id: "faq-5",

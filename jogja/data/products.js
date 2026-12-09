@@ -6,98 +6,98 @@
 window.FLORIST_PRODUCTS = [
   {
     id: "prod-01",
-    name: "Duka Cita Kuning",
-    categoryId: "duka-cita",
-    categoryName: "Bunga Papan Duka Cita",
-    size: "Foto rangkaian",
-    badge: "Koleksi Duka Cita",
-    description:
-      "Papan duka cita dengan tulisan turut berduka cita dan rangkaian bunga kuning.",
-    image: "../assets/images/jogja-duka-1.jpeg",
-    alt: "Karangan papan duka cita dengan bunga kuning"
-  },
-  {
-    id: "prod-02",
     name: "Duka Cita Hitam Putih",
     categoryId: "duka-cita",
     categoryName: "Bunga Papan Duka Cita",
     size: "Foto rangkaian",
     badge: "Koleksi Duka Cita",
     description:
-      "Papan duka cita bernuansa hitam putih dengan rangkaian bunga di bagian atas.",
-    image: "../assets/images/jogja-duka-2.jpeg",
+      "Papan duka cita dengan dominasi hitam putih dan rangkaian bunga krisan putih.",
+    image: "../assets/images/jogja-duka-1.jpeg",
     alt: "Karangan papan duka cita hitam putih dengan bunga putih"
   },
   {
-    id: "prod-03",
-    name: "Duka Cita Hijau Putih",
+    id: "prod-02",
+    name: "Duka Cita Hijau Kuning",
     categoryId: "duka-cita",
     categoryName: "Bunga Papan Duka Cita",
     size: "Foto rangkaian",
     badge: "Koleksi Duka Cita",
     description:
-      "Papan duka cita bernuansa hijau dan putih dengan hiasan bunga di sekelilingnya.",
+      "Papan duka cita bernuansa hijau dan kuning dengan rangkaian bunga di bagian atas dan bawah.",
+    image: "../assets/images/jogja-duka-2.jpeg",
+    alt: "Karangan papan duka cita hijau kuning dengan rangkaian bunga"
+  },
+  {
+    id: "prod-03",
+    name: "Duka Cita Biru Kuning",
+    categoryId: "duka-cita",
+    categoryName: "Bunga Papan Duka Cita",
+    size: "Foto rangkaian",
+    badge: "Koleksi Duka Cita",
+    description:
+      "Papan duka cita bernuansa biru dan kuning dengan rangkaian bunga cerah.",
     image: "../assets/images/jogja-duka-3.jpeg",
-    alt: "Karangan papan duka cita hijau putih dengan bunga"
+    alt: "Karangan papan duka cita biru kuning dengan bunga kuning dan putih"
   },
   {
     id: "prod-04",
-    name: "Duka Cita Putih Hitam",
-    categoryId: "duka-cita",
-    categoryName: "Bunga Papan Duka Cita",
+    name: "Grand Opening Merah Putih",
+    categoryId: "grand-opening",
+    categoryName: "Bunga Papan Grand Opening",
     size: "Foto rangkaian",
-    badge: "Koleksi Duka Cita",
+    badge: "Grand Opening",
     description:
-      "Papan duka cita dengan ornamen putih hitam dan rangkaian bunga kuning.",
+      "Papan ucapan selamat pembukaan dengan warna merah, putih, dan aksen biru.",
     image: "../assets/images/jogja-duka-4.jpeg",
-    alt: "Karangan papan duka cita dengan ornamen putih hitam"
+    alt: "Karangan papan ucapan selamat grand opening merah putih"
   },
   {
     id: "prod-05",
-    name: "Pernikahan Biru Merah",
-    categoryId: "pernikahan",
-    categoryName: "Bunga Papan Pernikahan",
+    name: "Ucapan Anniversary",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
     size: "Foto rangkaian",
-    badge: "Koleksi Pernikahan",
+    badge: "Ucapan Selamat",
     description:
-      "Papan ucapan happy wedding dengan warna biru dan merah serta bunga warna-warni.",
+      "Papan ucapan congratulations untuk anniversary dengan rangkaian bunga warna-warni.",
     image: "../assets/images/jogja-pernikahan-1.jpeg",
-    alt: "Karangan papan ucapan pernikahan bernuansa biru dan merah"
+    alt: "Karangan papan congratulations untuk anniversary"
   },
   {
     id: "prod-06",
-    name: "Pernikahan Merah Putih",
-    categoryId: "pernikahan",
-    categoryName: "Bunga Papan Pernikahan",
+    name: "Ucapan Promosi",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
     size: "Foto rangkaian",
-    badge: "Koleksi Pernikahan",
+    badge: "Ucapan Selamat",
     description:
-      "Papan ucapan happy wedding bernuansa merah putih dengan rangkaian bunga kuning.",
+      "Papan ucapan selamat atas promosi dengan rangkaian bunga merah, kuning, dan putih.",
     image: "../assets/images/jogja-pernikahan-2.jpeg",
-    alt: "Karangan papan ucapan pernikahan merah putih"
+    alt: "Karangan papan ucapan selamat atas promosi"
   },
   {
     id: "prod-07",
-    name: "Pernikahan Kuning Merah",
-    categoryId: "pernikahan",
-    categoryName: "Bunga Papan Pernikahan",
+    name: "Ucapan Anniversary",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
     size: "Foto rangkaian",
-    badge: "Koleksi Pernikahan",
+    badge: "Ucapan Selamat",
     description:
-      "Papan ucapan happy wedding dengan ornamen kuning dan bunga merah putih.",
+      "Papan ucapan congratulations untuk anniversary dengan rangkaian bunga warna-warni.",
     image: "../assets/images/jogja-pernikahan-3.jpeg",
-    alt: "Karangan papan ucapan pernikahan bernuansa kuning dan merah"
+    alt: "Karangan papan congratulations untuk anniversary"
   },
   {
     id: "prod-08",
-    name: "Pernikahan Biru Kuning",
-    categoryId: "pernikahan",
-    categoryName: "Bunga Papan Pernikahan",
+    name: "Ucapan Promosi",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
     size: "Foto rangkaian",
-    badge: "Koleksi Pernikahan",
+    badge: "Ucapan Selamat",
     description:
-      "Papan ucapan happy wedding biru kuning dengan rangkaian bunga warna-warni.",
+      "Papan ucapan selamat atas promosi dengan rangkaian bunga merah, kuning, dan putih.",
     image: "../assets/images/jogja-pernikahan-4.jpeg",
-    alt: "Karangan papan ucapan pernikahan biru kuning"
+    alt: "Karangan papan ucapan selamat atas promosi"
   }
 ];

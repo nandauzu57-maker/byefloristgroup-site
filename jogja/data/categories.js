@@ -14,12 +14,21 @@ window.FLORIST_CATEGORIES = [
     alt: "Bunga papan duka cita dengan rangkaian bunga kuning"
   },
   {
-    id: "pernikahan",
-    name: "Bunga Papan Pernikahan",
-    shortLabel: "Pernikahan",
+    id: "grand-opening",
+    name: "Bunga Papan Grand Opening",
+    shortLabel: "Grand Opening",
     description:
-      "Rangkaian bunga papan untuk mengucapkan selamat dan merayakan hari pernikahan.",
+      "Rangkaian ucapan selamat untuk pembukaan usaha dan acara spesial.",
     image: "../assets/images/jogja-pernikahan-1.jpeg",
-    alt: "Bunga papan ucapan selamat pernikahan dengan rangkaian bunga"
+    alt: "Bunga papan ucapan selamat untuk pembukaan usaha"
+  },
+  {
+    id: "ucapan-selamat",
+    name: "Bunga Papan Ucapan Selamat",
+    shortLabel: "Ucapan Selamat",
+    description:
+      "Pilihan rangkaian untuk anniversary, promosi, dan pencapaian baru.",
+    image: "../assets/images/jogja-pernikahan-2.jpeg",
+    alt: "Bunga papan ucapan selamat"
   }
 ];

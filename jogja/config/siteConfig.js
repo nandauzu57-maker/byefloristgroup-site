@@ -5,7 +5,7 @@ window.SITE_CONFIG = {
   brandName: "byefloristgroup",
   brandTagline: "Byeflorist Jogja & Sekitarnya",
   brandShortDescription:
-    "Karangan bunga papan dan rangkaian personal untuk momen berarti di Jogja dan sekitarnya.",
+    "Karangan bunga papan dan rangkaian personal untuk momen berarti. Berbasis di Jogja dan sekitarnya.",
 
   whatsappNumber: "6285879059904",
   whatsappDisplay: "0858-7905-9904",
@@ -27,7 +27,7 @@ window.SITE_CONFIG = {
 
   seo: {
     siteUrl: "https://byefloristgroup.store/jogja/",
-    pageTitle: "Karangan Bunga Jogja & Sekitarnya — byefloristgroup",
+    pageTitle: "Karangan Bunga Jogja & Sekitarnya | ByeFlorist",
     priceRange: "Rp - Rp",
     copyrightYear: "2026"
   }
