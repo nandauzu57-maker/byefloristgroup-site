@@ -39,7 +39,7 @@ window.SITE_CONFIG = {
     "https://www.google.com/maps/place/Byeflorist+Karangan+Bunga+Depok/@-6.3908571,106.7339128,17z/data=!3m1!4b1!4m6!3m5!1s0x2e69ef3d5a48b6b7:0x7d0dff5fe12a0987!8m2!3d-6.3908571!4d106.7339128!16s%2Fg%2F11_0x54hck?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
   // 2) googleMapsEmbedUrl: URL sematan peta Google Maps (iframe src)
   googleMapsEmbedUrl:
-    "https://maps.google.com/maps?output=embed&q=-6.3908571%2C106.7339128&z=17",
+    "https://maps.google.com/maps?output=embed&cid=9011139216702835079",
 
   // Pengaturan SEO & Schema LocalBusiness / Florist
   seo: {
