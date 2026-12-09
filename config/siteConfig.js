@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
 
   // Google Maps
   // 1) googleMapsLink: URL Google Maps saat tombol "Buka di Google Maps" diklik
-  googleMapsLink: "https://maps.app.goo.gl/bpyzsEDJxLjZ1c7w6?g_st=ic",
+  googleMapsLink: "https://byefloristgroup2.vercel.app/jogja/",
   // 2) googleMapsEmbedUrl: URL sematan peta Google Maps (iframe src)
   googleMapsEmbedUrl:
     "https://maps.google.com/maps?output=embed&q=Byeflorist+Karangan+Bunga+Depok,+Perum+Sawangan+Greenpark,+Jl.+Raya+Curug+No.9+Blok+C2,+Curug,+Bojongsari,+Kota+Depok,+Jawa+Barat+16517",
