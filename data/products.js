@@ -75,5 +75,159 @@ window.FLORIST_PRODUCTS = [
       "Papan ucapan selamat atas promosi dengan rangkaian bunga merah, kuning, dan putih.",
     image: "assets/images/papan-ucapan-promosi.jpeg",
     alt: "Karangan papan ucapan selamat atas promosi"
+  },
+  {
+    id: "prod-07",
+    name: "Turut Berduka Cita - Depok 08",
+    categoryId: "duka-cita",
+    categoryName: "Bunga Papan Duka Cita",
+    size: "Foto rangkaian",
+    badge: "Koleksi Duka Cita",
+    description: "Contoh karangan bunga papan duka cita dari koleksi Depok.",
+    image: "assets/images/bunga-depok-08.jpeg",
+    alt: "Bunga papan duka cita koleksi Depok nomor 8"
+  },
+  {
+    id: "prod-08",
+    name: "Selamat Berbahagia - Depok 09",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan selamat berbahagia dari koleksi Depok.",
+    image: "assets/images/bunga-depok-09.jpeg",
+    alt: "Bunga papan ucapan selamat berbahagia koleksi Depok nomor 9"
+  },
+  {
+    id: "prod-09",
+    name: "Grand Opening - Depok 10",
+    categoryId: "grand-opening",
+    categoryName: "Bunga Papan Grand Opening",
+    size: "Foto rangkaian",
+    badge: "Grand Opening",
+    description: "Contoh bunga papan ucapan pembukaan usaha dari koleksi Depok.",
+    image: "assets/images/bunga-depok-10.jpeg",
+    alt: "Bunga papan grand opening koleksi Depok nomor 10"
+  },
+  {
+    id: "prod-10",
+    name: "Happy Wedding - Depok 11",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
+    image: "assets/images/bunga-depok-11.jpeg",
+    alt: "Bunga papan happy wedding koleksi Depok nomor 11"
+  },
+  {
+    id: "prod-11",
+    name: "Happy Wedding - Depok 12",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
+    image: "assets/images/bunga-depok-12.jpeg",
+    alt: "Bunga papan happy wedding koleksi Depok nomor 12"
+  },
+  {
+    id: "prod-12",
+    name: "Grand Opening - Depok 13",
+    categoryId: "grand-opening",
+    categoryName: "Bunga Papan Grand Opening",
+    size: "Foto rangkaian",
+    badge: "Grand Opening",
+    description: "Contoh bunga papan ucapan pembukaan usaha dari koleksi Depok.",
+    image: "assets/images/bunga-depok-13.jpeg",
+    alt: "Bunga papan grand opening koleksi Depok nomor 13"
+  },
+  {
+    id: "prod-13",
+    name: "Grand Opening - Depok 14",
+    categoryId: "grand-opening",
+    categoryName: "Bunga Papan Grand Opening",
+    size: "Foto rangkaian",
+    badge: "Grand Opening",
+    description: "Contoh bunga papan ucapan pembukaan usaha dari koleksi Depok.",
+    image: "assets/images/bunga-depok-14.jpeg",
+    alt: "Bunga papan grand opening koleksi Depok nomor 14"
+  },
+  {
+    id: "prod-14",
+    name: "Happy Wedding - Depok 15",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
+    image: "assets/images/bunga-depok-15.jpeg",
+    alt: "Bunga papan happy wedding koleksi Depok nomor 15"
+  },
+  {
+    id: "prod-15",
+    name: "Ucapan Dirgahayu - Depok 16",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan dirgahayu dari koleksi Depok.",
+    image: "assets/images/bunga-depok-16.jpeg",
+    alt: "Bunga papan ucapan dirgahayu koleksi Depok nomor 16"
+  },
+  {
+    id: "prod-16",
+    name: "Happy Wedding - Depok 17",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
+    image: "assets/images/bunga-depok-17.jpeg",
+    alt: "Bunga papan happy wedding koleksi Depok nomor 17"
+  },
+  {
+    id: "prod-17",
+    name: "Happy Wedding - Depok 18",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
+    image: "assets/images/bunga-depok-18.jpeg",
+    alt: "Bunga papan happy wedding koleksi Depok nomor 18"
+  },
+  {
+    id: "prod-18",
+    name: "Happy Wedding - Depok 19",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan pernikahan dari koleksi Depok.",
+    image: "assets/images/bunga-depok-19.jpeg",
+    alt: "Bunga papan happy wedding koleksi Depok nomor 19"
+  },
+  {
+    id: "prod-19",
+    name: "Serah Terima Jabatan - Depok 20",
+    categoryId: "ucapan-selamat",
+    categoryName: "Bunga Papan Ucapan Selamat",
+    size: "Foto rangkaian",
+    badge: "Ucapan Selamat",
+    description: "Contoh bunga papan ucapan selamat atas serah terima jabatan.",
+    image: "assets/images/bunga-depok-20.jpeg",
+    alt: "Bunga papan ucapan serah terima jabatan koleksi Depok nomor 20"
+  },
+  {
+    id: "prod-20",
+    name: "Turut Berduka Cita - Depok 21",
+    categoryId: "duka-cita",
+    categoryName: "Bunga Papan Duka Cita",
+    size: "Foto rangkaian",
+    badge: "Koleksi Duka Cita",
+    description: "Contoh karangan bunga papan duka cita dari koleksi Depok.",
+    image: "assets/images/bunga-depok-21.jpeg",
+    alt: "Bunga papan duka cita koleksi Depok nomor 21"
   }
 ];
