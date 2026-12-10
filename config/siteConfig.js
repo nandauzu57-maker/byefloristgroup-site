@@ -43,7 +43,7 @@ window.SITE_CONFIG = {
 
   // Pengaturan SEO & Schema LocalBusiness / Florist
   seo: {
-    siteUrl: "https://contoh-domain-toko-bunga.com",
+    siteUrl: "https://byefloristgroup.store/depok/",
     priceRange: "Rp - Rp (Sesuaikan)",
     copyrightYear: "2026"
   }
